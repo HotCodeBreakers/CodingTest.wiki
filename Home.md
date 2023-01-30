@@ -9,7 +9,7 @@
 
 ## 🔥 𝑹𝒖𝒍𝒆
 - [그라운드 룰](https://github.com/HotCodeBreakers/CodingTest/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [이슈/PR rule]()
+- [이슈/PR rule](https://github.com/HotCodeBreakers/CodingTest/wiki/%EC%9D%B4%EC%8A%88-PR-%EB%A3%B0)
 - [브랜치 전략]()
 - [커밋 스타일 가이드]()
 
