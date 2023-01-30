@@ -1,0 +1,19 @@
+<div align="center">
+
+<img width="1257" alt="image" src="https://user-images.githubusercontent.com/96969693/215374859-e7dc388e-460f-476d-bd6c-913165ccbe10.png">
+
+# 𝑯𝒐𝒕𝑪𝒐𝒅𝒆𝑩𝒓𝒆𝒂𝒌𝒆𝒓𝒔
+𝙸 𝚗𝚎𝚟𝚎𝚛 𝚍𝚛𝚎𝚊𝚖𝚎𝚍 𝚊𝚋𝚘𝚞𝚝 𝚜𝚞𝚌𝚌𝚎𝚜𝚜, 𝙸 𝚠𝚘𝚛𝚔𝚎𝚍 𝚏𝚘𝚛 𝚒𝚝.
+
+</div>
+
+## 🟣 𝑹𝒖𝒍𝒆
+- [그라운드 룰]()
+- [이슈/PR rule]()
+- [브랜치 전략]()
+- [커밋 스타일 가이드]()
+
+## 💁🏻 𝑴𝒆𝒎𝒃𝒆𝒓𝒔
+|김상효|박성수|이지수|전승훈|
+|--|--|--|--|
+|<img width="20" alt="macbook" src="https://raw.githubusercontent.com/eirikmadland/notion-icons/master/v5/icon3/ul-github.svg">[𝐒𝐇𝟎𝟏𝟐𝟑](https://github.com/SH0123)| <img width="20" alt="macbook" src="https://raw.githubusercontent.com/eirikmadland/notion-icons/master/v5/icon3/ul-github.svg">[𝐬𝐮𝐧𝐬𝐡𝐢𝐧𝐢𝐧𝐠𝐬𝐨𝐨](https://github.com/sunshiningsoo)|  <img width="20" alt="macbook" src="https://raw.githubusercontent.com/eirikmadland/notion-icons/master/v5/icon3/ul-github.svg">[𝐝𝐞𝐬𝐥𝐨𝐠](https://github.com/deslog)|  <img width="20" alt="macbook" src="https://raw.githubusercontent.com/eirikmadland/notion-icons/master/v5/icon3/ul-github.svg">[𝐒𝐞𝐨𝐧𝐉𝐞𝐨𝐧](https://github.com/SeonJeon)| 
